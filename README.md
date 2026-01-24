@@ -3,7 +3,7 @@
 
  - Pronouns: he/him/his
  - I’m currently 🌱 enrolled in a Performance Engineering Course through MIT and am experimenting with modding video games (currently Lethal Company and Borderlands 2)
- - I enjoy 🤿 diving deeper into JavaScript and React, and 🚶exploring radio technology, data analysis, and hiking in my free time
+ - I enjoy 🤿 diving deeper into assembly and APIs, and 🚶exploring radio technology, data analysis, and hiking in my free time
  - I'm trying to get back into reading for fun, so if you have any good book recommendations (fantasy or otherwise), please let me know!
    
  <br>
