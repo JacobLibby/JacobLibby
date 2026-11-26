@@ -2,13 +2,13 @@
   My name is Jacob Libby and I love to spend my down-time working on full-stack passion projects and expanding my knowledge and proficiencies.
 
  - Pronouns: he/him/his
- - I enjoy 🤿 diving deeper into assembly and 🚶exploring radio technology, data analysis, and hiking in my free time
+ - I enjoy diving deeper into assembly and exploring radio technology, data analysis, and hiking in my free time
  - Bardcode is my current passion project, and I'm having a ton of fun with it. I hope you will too :)
- - I'm trying to get into modding video games (Lethal Company, Borderlands 2, Baldur's Gate 3)
+ - I'm trying to get into modding video games (Lethal Company, Borderlands 2, Baldur's Gate 3, Cyberpunk 2077)
  - I've been enjoying reading fun these past few years, so if you have any good book recommendations (fantasy or otherwise), please let me know!
    
  <br>
- ⚡Fun Facts (about the world and Jacob) ⚡:
+ Fun Facts (about the world and Jacob) :
 <ol>
   <li>The "O" and "|" on electrical devices actually denote 0 (off) and 1 (on) in binary</li>
   <li>The first computer bug was a moth</li>
@@ -19,4 +19,4 @@
         
  <br>
  
- <b>📫 Please feel free to reach out via email: jacobmlibby@gmail.com </b>
+ <b> Please feel free to reach out via email: jacobmlibby@gmail.com </b>
