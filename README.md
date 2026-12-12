@@ -22,7 +22,7 @@
  Fun Facts (misc) :
 <ol>
   <li>The "O" and "|" on electrical devices actually denote 0 (off) and 1 (on) in binary</li>
-  <li>The first computer bug was a moth</li>
+  <li>One of the first computer bugs was a moth (https://en.wikipedia.org/wiki/Software_bug#/media/File:First_Computer_Bug,_1947.jpg)</li>
   </ol>
         
  <br>
